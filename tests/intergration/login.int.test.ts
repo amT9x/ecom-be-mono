@@ -1,12 +1,12 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { resetDatabase, resetDatabaseUser, testPool } from "../setup/test_db";
-import { PasswordService } from "../../src/shared/security/password.service";
-import { JwtService } from "../../src/shared/security/jwt.service";
-import { PostgresRefreshTokenRepository } from "../../src/modules/auth/infrastructure/postgres-refresh-token.repository";
-import { PostgresUserRepository } from "../../src/modules/user/infrastructure/postgres-user.repository";
-import { LoginUseCase } from "../../src/modules/auth/application/login.usecase";
-import { USER } from "../setup/constanst";
-import { seedUser } from "../setup/seed-test";
+import { resetDatabase, resetDatabaseUser, testPool } from "../setup/test_db.js";
+import { PasswordService } from '../../src/shared/security/password.service.js';
+import { JwtService } from '../../src/shared/security/jwt.service.js';
+import { PostgresRefreshTokenRepository } from '../../src/modules/auth/infrastructure/postgres-refresh-token.repository.js';
+import { PostgresUserRepository } from '../../src/modules/user/infrastructure/postgres-user.repository.js';
+import { LoginUseCase } from '../../src/modules/auth/application/login.usecase.js';
+import { USER } from '../setup/constanst.js';
+import { seedUser } from '../setup/seed-test.js';
 
 describe("Login", () => {
   let loginUsecase: LoginUseCase;
