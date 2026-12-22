@@ -1,9 +1,9 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { resetDatabaseUser, testPool } from "../../setup/test_db";
-import { seedUser } from "../../setup/seed-test";
-import { USER } from "../../setup/constanst";
-import { PostgresUserRepository } from "../../../src/modules/user/infrastructure/postgres-user.repository";
-import { UpdateProfileUsecase } from '../../../src/modules/user/application/update-profile.usecase';
+import { resetDatabaseUser, testPool } from "../../setup/test_db.js";
+import { seedUser } from "../../setup/seed-test.js";
+import { USER } from '../../setup/constanst.js';
+import { PostgresUserRepository } from '../../../src/modules/user/infrastructure/postgres-user.repository.js';
+import { UpdateProfileUsecase } from '../../../src/modules/user/application/update-profile.usecase.js';
 
 describe("UpdateProfileUserUseCase", () => {
   const repository = new PostgresUserRepository(testPool);

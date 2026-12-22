@@ -1,10 +1,10 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { resetDatabaseUser } from "../../setup/test_db";
-import { seedUser } from "../../setup/seed-test";
-import { USER } from "../../setup/constanst";
-import { PostgresUserRepository } from "../../../src/modules/user/infrastructure/postgres-user.repository";
-import { DeleteUserUsecase } from '../../../src/modules/user/application/delete-user.usecase';
-import { testPool } from "../../setup/test_db";
+import { resetDatabaseUser } from "../../setup/test_db.js";
+import { seedUser } from "../../setup/seed-test.js";
+import { USER } from "../../setup/constanst.js";
+import { PostgresUserRepository } from "../../../src/modules/user/infrastructure/postgres-user.repository.js";
+import { DeleteUserUsecase } from '../../../src/modules/user/application/delete-user.usecase.js';
+import { testPool } from "../../setup/test_db.js";
 
 describe("DeleteUserUsecase", () => {
   const repository = new PostgresUserRepository(testPool);
