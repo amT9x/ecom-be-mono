@@ -56,6 +56,10 @@
     "typescript": "6.0.3",
     "vitest": "4.1.5"
   },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "vite": "8.1.7"
+  },
   "lint-staged": {
     "*.{ts,js}": [
       "eslint --fix",
