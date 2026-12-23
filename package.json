@@ -58,7 +58,10 @@
   },
   "overrides": {
     "cross-spawn": "7.1.1",
-    "vite": "8.1.7"
+    "vite": "8.1.7",
+    "js-yaml": "4.3.2",
+    "fast-uri": "3.1.9",
+    "brace-expansion": "1.1.21"
   },
   "lint-staged": {
     "*.{ts,js}": [
