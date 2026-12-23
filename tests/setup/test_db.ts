@@ -1,5 +1,5 @@
 import { Pool } from 'pg';
-import { env } from '../../src/config/env.ts';
+import { env } from '../../src/config/env.js';
 
 if (!env.DB_URL) {
   throw new Error('DB_URL missing');

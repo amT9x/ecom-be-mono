@@ -1,9 +1,9 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { resetDatabaseUser, testPool } from "../../setup/test_db";
-import { USER } from "../../setup/constanst";
-import { CreateUserUsecase } from "../../../src/modules/user/application/create-user.usecase";
-import { PostgresUserRepository } from "../../../src/modules/user/infrastructure/postgres-user.repository";
-import { PasswordService } from "../../../src/shared/security/password.service";
+import { resetDatabaseUser, testPool } from "../../setup/test_db.js";
+import { USER } from "../../setup/constanst.js";
+import { CreateUserUsecase } from "../../../src/modules/user/application/create-user.usecase.js";
+import { PostgresUserRepository } from "../../../src/modules/user/infrastructure/postgres-user.repository.js";
+import { PasswordService } from "../../../src/shared/security/password.service.js";
 
 describe("CreateUserUseCase", () => {
   const password_hash = new PasswordService();
