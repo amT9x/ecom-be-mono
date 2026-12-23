@@ -16,8 +16,7 @@ validate() {
   npm ci
   npm run lint
   npm run typecheck
-  npm audit --audit-level=high || true
-  npm audit --audit-level=critical
+  npm audit --audit-level=high
 }
 
 # =========================
@@ -105,7 +104,7 @@ run_app() {
       break
     fi
     sleep 1
-    
+
   done
 
   docker inspect -f '{{.State.Running}}' "$APP_CONTAINER"
